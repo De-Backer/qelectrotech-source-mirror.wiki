@@ -6,3 +6,5 @@ purpose:
 
 explaining the file `*.elmt` and then `*.qet`
 and this for developers.
+
+## [elements XML structure](XML-elements)
