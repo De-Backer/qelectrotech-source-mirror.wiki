@@ -34,6 +34,8 @@ Example:
 `<name lang="en">fuse</name>`
 
 ### elementInformations
+see [definition attribute](definition_attribute#link-type) when used
+
 Example:
 `<elementInformations>`
 
@@ -43,6 +45,9 @@ children : elementInformation
 
 Example:
 `<elementInformation show="1" name="comment">comments</elementInformation>`
+### kindInformations 
+
+see [definition attribute](definition_attribute#link-type) when used
 ### informations
 Example:
 `<informations>Author: The QElectroTech team
