@@ -5,6 +5,3 @@ Or the XML element creator guide. This page aims to describe the XML structure u
 The main XML element is therefore the “definition” tag. In case we have more than one type of definition in the future, we use the type attribute to specify that this is an element definition.
 
 ## [definition](elements_definition)
-### uuid
-`<uuid uuid="{0d6a4894-51d4-44ac-9279-290fe336798f}"/>`
-* Uuid used to compare two elements 
