@@ -1,8 +1,4 @@
-## definition
-Example:
-`<definition type="element" width="" height="" hotspot_x="" hotspot_y="" orientation="dyyy" version="" link_type="">`
-
-Attribute: 
+# Attribute: 
 * type : "element" (See "const QDomDocument ElementScene::toXml(bool all_parts)" file "sources/editor/elementscene.cpp")
     
 ## Element dimensions
