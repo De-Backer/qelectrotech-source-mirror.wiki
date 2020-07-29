@@ -10,6 +10,7 @@
 * hotspot_x
 * hotspot_y
 * The element hooking point designates the point hooked to the mouse cursor during a drag'n drop of the element. They must be full coordinates. “Hotspot_x” is the abscissa, “hotspot_y” is the ordinate. The upper left corner of the rectangle delimiting the element is considered to be the origin. If the values ​​provided exceed the bounding rectangle, they will be limited to the size of the element. The hotspot is also the center of rotation used when changing the orientation of the element.
+![](https://qelectrotech.org/wiki_new/_media/doc/schema_xml_element1.png)
 ## orientation
  * Element orientation  **!!!(we keep the orientation for compatibility with previous version of qet (fixt on "dyyy"))**
 
