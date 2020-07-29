@@ -14,6 +14,8 @@
 ## orientation
  * Element orientation  **!!!(we keep the orientation for compatibility with previous version of qet (fixt on "dyyy"))**
 
+see git id 971ce1facb08092c68cc9c72df1912e786bc8018
+
 ### info of version 0.3 
         It is then necessary to define what are the possible orientations of the element. Element orientation is used when laying conductors but also to prevent the user from turning an element in a direction that would not make sense. The orientation attribute is defined by a series of 4 characters, each character defining the behavior for an orientation.
         + 1 st character: North
