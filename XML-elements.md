@@ -30,8 +30,8 @@ attribute : none
 
 children : name
 
-Example:
-`<name lang="en">fuse</name>`
+> Example:
+> `<name lang="en">fuse</name>`
 
 ### elementInformations
 see [definition attribute link type](definition_attribute#link-type) when used
@@ -43,8 +43,8 @@ parent : definition
 
 children : elementInformation
 
-Example:
-`<elementInformation show="1" name="comment">comments</elementInformation>`
+> Example:
+> `<elementInformation show="1" name="comment">comments</elementInformation>`
 ### kindInformations 
 
 see [definition attribute link type](definition_attribute#link-type) when used
