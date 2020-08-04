@@ -10,7 +10,7 @@ The main XML element is therefore the “definition” tag. In case we have more
 Example:
 `<definition type="element" width="" height="" hotspot_x="" hotspot_y="" orientation="dyyy" version="" link_type="">`
 
-[attribute](definition_attribute.md)
+[attribute](definition_attribute)
 
 ### uuid
 parent : definition
@@ -34,7 +34,7 @@ children : name
 > `<name lang="en">fuse</name>`
 
 ### elementInformations
-see [definition attribute link type](definition_attribute.md#link-type) when used
+see [definition attribute link type](definition_attribute#link-type) when used
 
 Example:
 `<elementInformations>`
@@ -47,7 +47,7 @@ children : elementInformation
 > `<elementInformation show="1" name="comment">comments</elementInformation>`
 ### kindInformations 
 
-see [definition attribute link type](definition_attribute.md#link-type) when used
+see [definition attribute link type](definition_attribute#link-type) when used
 ### informations
 Example:
 `<informations>Author: The QElectroTech team
