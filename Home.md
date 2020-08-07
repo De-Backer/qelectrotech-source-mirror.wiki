@@ -9,5 +9,5 @@ and this for developers.
 
 ## [elements XML structure](XML-elements)
 
-![](http://geek-and-poke.com/geekandpoke/2015/8/27/be-aware)
+## [contributor to wiki](contributor_to_wiki_guidelines)
 

@@ -1,0 +1,3 @@
+# contributor to wiki guidelines 
+
+![](https://images.squarespace-cdn.com/content/v1/518f5d62e4b075248d6a3f90/1440708225336-222IWR08EAYDB702LXWE/ke17ZwdGBToddI8pDm48kIXUpvhBrBZPKoLIxiWlZx97gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UW6r-5KZab7F0Ak3dvMWCwb56ceReDoNB9OE6BF3ct6_tN_KfIuurh-w-x7bjNuMJA/image-asset.jpeg?format=1500w)
