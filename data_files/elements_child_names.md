@@ -2,7 +2,7 @@
 Example:
 `<names>`
 
-parent : definition
+parent : [definition](elements_XML)
 
 attribute : none
 

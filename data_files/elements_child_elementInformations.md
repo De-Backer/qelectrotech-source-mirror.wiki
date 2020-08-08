@@ -4,7 +4,7 @@ see [definition attribute link type](elements_definition_attribute#link-type) wh
 Example:
 `<elementInformations>`
 
-parent : definition
+parent : [definition](elements_XML)
 
 children : elementInformation
 

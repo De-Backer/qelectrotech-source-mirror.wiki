@@ -1,11 +1,16 @@
 # property
 Example:
-`<property name="saveddate" show="1">2020-08-02</property>`
+`<property name="savedfilename" show="1">my_project</property>`
 
-parent : properties
+parent : [properties](project_child_properties)
 
 attribute :
-   * name
+   * name :
+      * savedfilename
+      * saveddate
+      * savedtime
+      * savedfilepath
    * show
+     1 or 0
    
  

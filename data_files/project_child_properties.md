@@ -3,7 +3,7 @@ This contains all properties of the project.
 Example:
 `<properties>`
 
-parent : project
+parent : [project](project_XML)
 
 attribute : none
 
