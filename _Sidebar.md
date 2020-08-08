@@ -1,6 +1,3 @@
-[Home](Home)
-[tools](tools)
-
   * [XML-elements](elements_XML)
     * [attribute](elements_definition_attribute)
     * child elements
