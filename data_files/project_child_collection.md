@@ -2,7 +2,7 @@
 Example:
 `<collection>`
 
-parent : project
+parent : [project](project_XML)
 
 attribute : none
 

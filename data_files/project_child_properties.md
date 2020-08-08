@@ -8,5 +8,5 @@ parent : project
 attribute : none
 
 ## child elements
- *  [property](project_properties_child_property)
+   * [property](project_properties_child_property)
   
