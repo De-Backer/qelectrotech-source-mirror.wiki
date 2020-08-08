@@ -10,4 +10,8 @@
          *  [kindInformations](elements_child_kindInformations)
          *  [elementInformations](elements_child_elementInformations) 
  *   [XML-project](project_XML)
- *   [contributor to wiki guidelines](contributor_to_wiki_guidelines)
+     *  child elements
+         *  [properties](project_child_properties)
+         *  [newdiagrams](project_child_newdiagrams)
+         *  [diagram](project_child_diagram)
+         *  [collection](project_child_collection)
