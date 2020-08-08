@@ -8,6 +8,8 @@ explaining the file `*.elmt` and then `*.qet`
 and this for developers.
 
 ## [elements XML structure](elements_XML)
+Note: the elements file contains 1 element. (this may change in the future)
+## [project XML structure](project_XML)
 
 ## [contributor to wiki](contributor_to_wiki_guidelines)
 

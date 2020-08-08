@@ -9,5 +9,5 @@
          *  [description](elements_child_description)
          *  [kindInformations](elements_child_kindInformations)
          *  [elementInformations](elements_child_elementInformations) 
- *   [XML-diagram](diagram_XML)
+ *   [XML-project](project_XML)
  *   [contributor to wiki guidelines](contributor_to_wiki_guidelines)

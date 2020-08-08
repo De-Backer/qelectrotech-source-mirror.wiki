@@ -1,0 +1,21 @@
+# The XML structure used to describe the project in QElectroTech 0.8
+
+Or the XML project creator guide. This page aims to describe the XML structure used to store the diagram and the elements used in QElectroTech. It is aimed at QET developers but also at non-developers.
+
+
+## project
+ **is a root element**
+
+Example:
+`<project version="0.80" title="my_title">`
+
+### attribute
+ *  version : QET::version
+ *  title :
+
+### child elements
+ *  [properties](project_child_properties)
+ *  [newdiagrams](project_child_newdiagrams)
+ *  [diagram](project_child_diagram)
+ *  [collection](project_child_collection)
+ 
