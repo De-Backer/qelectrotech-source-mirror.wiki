@@ -11,5 +11,7 @@ and this for developers.
 Note: the elements file contains 1 element. (this may change in the future)
 ## [project XML structure](project_XML)
 
+## [Tools for developers](tools)
+
 ## [contributor to wiki](contributor_to_wiki_guidelines)
 
