@@ -10,15 +10,15 @@ The main XML element is therefore the “definition” tag. In case we have more
 Example:
 `<definition type="element" width="" height="" hotspot_x="" hotspot_y="" orientation="dyyy" version="" link_type="">`
 
-[attribute](definition_attribute)
+[attribute](elements_definition_attribute)
 
 ### child elements
- *  [uuid](child_uuid)
- *  [names](child_names)
- *  [informations](child_informations)
- *  [description](child_description)
- *  [kindInformations](child_kindInformations)
- *  [elementInformations](child_elementInformations)
+ *  [uuid](elements_child_uuid)
+ *  [names](elements_child_names)
+ *  [informations](elements_child_informations)
+ *  [description](elements_child_description)
+ *  [kindInformations](elements_child_kindInformations)
+ *  [elementInformations](elements_child_elementInformations)
 
 
 

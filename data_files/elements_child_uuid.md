@@ -6,15 +6,4 @@ Example:
 
 attribute : uuid
 * Uuid used to compare two elements 
-### names
-Example:
-`<names>`
 
-parent : definition
-
-attribute : none
-
-children : name
-
-> Example:
-> `<name lang="en">fuse</name>` 

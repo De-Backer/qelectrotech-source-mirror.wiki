@@ -7,7 +7,7 @@ purpose:
 explaining the file `*.elmt` and then `*.qet`
 and this for developers.
 
-## [elements XML structure](XML-elements)
+## [elements XML structure](elements_XML)
 
 ## [contributor to wiki](contributor_to_wiki_guidelines)
 

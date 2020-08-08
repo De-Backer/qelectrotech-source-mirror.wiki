@@ -1,5 +1,5 @@
 # elementInformations
-see [definition attribute link type](definition_attribute#link-type) when used
+see [definition attribute link type](elements_definition_attribute#link-type) when used
 
 Example:
 `<elementInformations>`

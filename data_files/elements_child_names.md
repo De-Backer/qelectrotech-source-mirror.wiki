@@ -1,9 +1,10 @@
 # names
 Example:
+`<names>`
 
 parent : definition
 
 attribute : none
 
 ## child elements
- *  [name](child_name)
+ *  [name](elements_child_name)
