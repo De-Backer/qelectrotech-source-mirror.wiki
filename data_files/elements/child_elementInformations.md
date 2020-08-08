@@ -1,0 +1,12 @@
+# elementInformations
+see [definition attribute link type](definition_attribute#link-type) when used
+
+Example:
+`<elementInformations>`
+
+parent : definition
+
+children : elementInformation
+
+> Example:
+> `<elementInformation show="1" name="comment">comments</elementInformation>` 

@@ -13,27 +13,13 @@ Example:
 [attribute](definition_attribute)
 
 ### child elements
-[uuid](child_uuid)
-[names](child_names)
-[informations](child_informations)
-[description](child_description)
+ *  [uuid](child_uuid)
+ *  [names](child_names)
+ *  [informations](child_informations)
+ *  [description](child_description)
+ *  [kindInformations](child_kindInformations)
+ *  [elementInformations](child_elementInformations)
 
 
-
-### elementInformations
-see [definition attribute link type](definition_attribute#link-type) when used
-
-Example:
-`<elementInformations>`
-
-parent : definition
-
-children : elementInformation
-
-> Example:
-> `<elementInformation show="1" name="comment">comments</elementInformation>`
-### kindInformations 
-
-see [definition attribute link type](definition_attribute#link-type) when used
 
 
