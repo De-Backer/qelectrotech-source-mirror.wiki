@@ -19,3 +19,4 @@ Example:
  *  [diagram](project_child_diagram)
  *  [collection](project_child_collection)
  
+![](project_schema.png)
