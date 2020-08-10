@@ -19,4 +19,4 @@ Example:
  *  [diagram](project_child_diagram)
  *  [collection](project_child_collection)
  
-![](project_schema.png)
+![](https://github.com/De-Backer/qelectrotech-source-mirror/wiki/data_files/project_schema.png)
