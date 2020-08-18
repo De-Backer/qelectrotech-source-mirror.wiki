@@ -1,4 +1,6 @@
 
+Installation of development tools for microsoft windows: https://qelectrotech.org/wiki_new/doc/qt_pour_windows
+
 View XML Document: https://xmlgrid.net/ 
 
 sysinternals-suite: https://docs.microsoft.com/en-us/sysinternals/downloads/sysinternals-suite
