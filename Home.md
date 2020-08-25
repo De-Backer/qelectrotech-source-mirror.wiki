@@ -12,6 +12,7 @@ Note: the elements file contains 1 element. (this may change in the future)
 ## [project XML structure](project_XML)
 
 ## [Tools for developers](tools)
+## [doc for developers](https://de-backer.github.io/qelectrotech-source-mirror/html/pages.html)
 
 ## [contributor to wiki](contributor_to_wiki_guidelines)
 
